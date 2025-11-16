@@ -1,0 +1,15 @@
+com\examly\springapp\repositories\EnrollmentRepository.class
+com\examly\springapp\services\LanguageService.class
+com\examly\springapp\SpringappApplication.class
+com\examly\springapp\entities\Enrollment.class
+com\examly\springapp\entities\LearningGoal.class
+com\examly\springapp\services\EnrollmentService.class
+com\examly\springapp\repositories\LanguageRepository.class
+com\examly\springapp\entities\Course.class
+com\examly\springapp\entities\User.class
+com\examly\springapp\services\UserService.class
+com\examly\springapp\services\CourseService.class
+com\examly\springapp\repositories\CourseRepository.class
+com\examly\springapp\repositories\UserRepository.class
+com\examly\springapp\controller\UserController.class
+com\examly\springapp\entities\Language.class
